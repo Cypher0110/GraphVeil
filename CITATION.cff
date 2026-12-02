@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Unreviewed research prototype. If you use it, cite this software and the original method papers."
+title: "GraphVeil: research prototype for graph-based facial verification with revocable templates"
+version: 0.2.0
+type: software
+license: Apache-2.0
+authors:
+  - name: "GraphVeil contributors"

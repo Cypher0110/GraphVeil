@@ -1,0 +1,65 @@
+{
+  "unprotected_geometry(A-like, insecure)": {
+    "eer": 0.004166666666666667,
+    "eer_ci95_pair_bootstrap": [
+      0.0,
+      0.00807357594936709
+    ],
+    "roc_auc": 0.9999611023206751,
+    "tar_at_far": {
+      "0.01": 1.0,
+      "0.001": 0.9916666666666667
+    },
+    "n_genuine": 240,
+    "n_impostor": 6320,
+    "d_sys_cross_app": 0.9938598098148663,
+    "mean_score_old_vs_revoked_template": 0.9999999999994997
+  },
+  "biohash_k64": {
+    "eer": 0.008362068965517241,
+    "eer_ci95_pair_bootstrap": [
+      0.004163907284768211,
+      0.013314737851662421
+    ],
+    "roc_auc": 0.9994821334388185,
+    "tar_at_far": {
+      "0.01": 0.9916666666666667,
+      "0.001": 0.8708333333333333
+    },
+    "n_genuine": 240,
+    "n_impostor": 6320,
+    "d_sys_cross_app": 0.05606246772334184,
+    "mean_score_old_vs_revoked_template": 0.5013671875
+  },
+  "iom_q256_m16": {
+    "eer": 0.004166666666666667,
+    "eer_ci95_pair_bootstrap": [
+      0.0003164556962025317,
+      0.007104223125564591
+    ],
+    "roc_auc": 0.9999489055907173,
+    "tar_at_far": {
+      "0.01": 1.0,
+      "0.001": 0.9916666666666667
+    },
+    "n_genuine": 240,
+    "n_impostor": 6320,
+    "d_sys_cross_app": 0.027750596401820156,
+    "mean_score_old_vs_revoked_template": 0.06240234375
+  },
+  "_notes": {
+    "data": "SYNTHETIC procedural landmarks \u2014 not real faces; separability is a generator parameter",
+    "token_model": "Tokens are server-derived per (app,user,epoch), so an impostor probing victim i's slot is transformed with victim i's token. The EER is therefore the 'known/stolen-token' setting; no benefit from token secrecy is claimed.",
+    "ci": "pair-level bootstrap underestimates variance; subject-level bootstrap is planned",
+    "graph_build_ms_mean": 0.2036786125074741,
+    "graph_build_ms_std": 0.06302428139751301,
+    "gcn_forward_ms_untrained_numpy": 0.06895968000208086,
+    "python": "3.13.18",
+    "seed": 2026,
+    "split": {
+      "train_ids": 150,
+      "test_ids": 80,
+      "samples_per_test_id": 4
+    }
+  }
+}

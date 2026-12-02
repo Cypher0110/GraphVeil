@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+# never commit biometric data, keys, datasets, or enrollment stores
+data/
+datasets/
+enrollments/
+*.npz
+*.key
+*.pem
+captures/
+
+# local tool / editor folders
+.qodo/
+.vscode/
+.venv/
+venv/
+demo_store/
+# downloaded model files (fetched by `python -m graphveil.app setup`)
+models/
+*.task
+
+# transfer archives
+*.zip
+
+# calibration diagnostics (numbers only, but keep them local)
+diagnostics*.csv
+diag_*.csv

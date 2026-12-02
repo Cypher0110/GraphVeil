@@ -1,0 +1,5 @@
+record_encryption: {algorithm: AES-256-GCM, nonce_bytes: 12, kdf: HKDF-SHA256}
+key_provider: env            # env | kms (implement KeyProvider)
+protector: {name: biohash, dim: 128, n_bits: 64}   # biohash | iom
+enrollment_ttl_days: 365
+allow_insecure_protector: false

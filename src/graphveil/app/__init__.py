@@ -1,0 +1,1 @@
+"""Live webcam demo application."""

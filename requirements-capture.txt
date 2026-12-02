@@ -1,0 +1,3 @@
+# Live webcam app (python -m graphveil.app). Install on top of requirements.txt.
+opencv-python>=4.10
+mediapipe>=0.10.30

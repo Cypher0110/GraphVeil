@@ -1,0 +1,4 @@
+seed: 2026
+far_targets: [0.01, 0.001]
+bootstrap: {n: 1000, unit: subject}
+datasets: {}   # fill only after licence review; see docs/limitations.md
