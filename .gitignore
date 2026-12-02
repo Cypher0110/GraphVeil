@@ -19,7 +19,7 @@ captures/
 venv/
 demo_store/
 # downloaded model files (fetched by `python -m graphveil.app setup`)
-models/
+/models/
 *.task
 
 # transfer archives
